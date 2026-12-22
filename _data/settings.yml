@@ -7,10 +7,10 @@ disqus:
 google-ID: 'UA-112060364-2'
 
 menu:
-- {name: 'Portfolio',  url: 'facts'}
-- {name: 'Events', url: 'resources'}
-- {name: 'About',              url: 'about'}
-- {name: 'Contact',            url: 'contact'}
+- {name: 'Bookings',  url: 'facts'}
+- {name: 'Events',    url: 'resources'}
+- {name: 'Bio',       url: 'about'}
+- {name: 'Contact',   url: 'contact'}
 
 # Available social icons are powered by Font Awesome, so you can use any icon that they offer
 social:
