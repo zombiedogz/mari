@@ -1,5 +1,5 @@
 ---
-layout: category
+layout: page
 title: Bookings
 category: bookings
 permalink: /bookings
