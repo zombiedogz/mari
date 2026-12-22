@@ -2,8 +2,8 @@
 layout: post
 title: "Welcome to Mari"
 author: "Patrick"
-categories: documentation
-tags: [documentation,sample]
+categories: about
+tags: [about.welcome]
 image: ms001.jpg
 ---
 
