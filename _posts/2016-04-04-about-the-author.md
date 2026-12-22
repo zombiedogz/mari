@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "About the Author"
-author: "Paul Le"
-categories: facts
-tags: [sample]
+title: "About Marisol"
+author: "Patrick"
+categories: about
+tags: [about]
 image: ms018.jpg
 ---
 
