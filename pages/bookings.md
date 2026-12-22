@@ -6,4 +6,4 @@ permalink: /bookings
 ---
 
 
-Bookings
+# Bookings
