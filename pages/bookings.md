@@ -5,9 +5,6 @@ category: bookings
 permalink: /bookings
 ---
 
-
-# Bookings
-
 Marisol is an Ohio-based vocalist and multi-instrumentalist who studied voice at Otterbein University in Westerville, pairing formal vocal training with warm, adaptable live sets. Accompanied on piano or guitar, she moves effortlessly through jazz, pop, rock, gospel, and acoustic repertoire—spanning 1970s and 1980s classics through today's hits.
 
 Whether anchoring a quiet dinner room or lifting a weekend crowd, her performances are built around clear musicianship, familiar hooks, and pacing that fits the space.
